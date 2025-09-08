@@ -13,19 +13,20 @@ It focuses on:\
 - Providing policymakers and the public with an accessible visual
 summary.
 
+![Dashboard Preview](images/dashboard.png)
 ------------------------------------------------------------------------
 
 ## Repository Structure
 
     global-urbanisation-dashboard/
     ├── dashboard/
-    │   └── Global_Urbanisation.pbix   # Power BI dashboard file
+    │   └── population_dashboard.pbix   # Power BI dashboard file
     ├── data/
     │   ├── Data.csv                   # Population data (1960–2050)
     │   ├── Country Groupings.xlsx     # Income and regional groupings
     │   └── Metadata.xlsx              # Variable descriptions
     ├── report/
-    │   └── Urbanisation_Report.pdf    # Analytical and design report
+    │   └── dashboard_report.pdf    # Analytical and design report
     ├── LICENSE
     └── README.md
 
@@ -53,9 +54,9 @@ summary.
 ## Authorship & Contact
 
 Developed by **Jose Wong**\
-📧 j.wong@mail.com\
-🔗 [LinkedIn](https://www.linkedin.com/in/jose-wongg)\
-🐙 [GitHub](https://github.com/JoseWongg)
+j.wong@mail.com\
+https://www.linkedin.com/in/jose-wongg
+https://github.com/JoseWongg
 
 ------------------------------------------------------------------------
 
