@@ -52,11 +52,13 @@ summary.
 ------------------------------------------------------------------------
 
 ## Authorship & Contact
-
-Developed by **Jose Wong**\
-j.wong@mail.com\
-https://www.linkedin.com/in/jose-wongg
+Developed by **Jose Wong**  
+j.wong@mail.com  
+https://www.linkedin.com/in/jose-wongg  
 https://github.com/JoseWongg
+
+## License
+MIT — see the [LICENSE](LICENSE) file for details.
 
 ------------------------------------------------------------------------
 
